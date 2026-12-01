@@ -48,14 +48,14 @@
   },
   {
     "id": "api-2",
-    "title": "API 2 · Töötle API-andmeid R-is",
-    "description": "Küsi statistikaandmed, tee R-is arvutus ja tõlgenda joonist.",
+    "title": "API 2 · API-andmete pärimine ja võrdlemine",
+    "description": "Kuidas jõuab andmevalik Statistikaameti API-le ja kuidas saad vastuse põhjal kvartaleid võrrelda?",
     "topics": [
       "Andmepädevus"
     ],
     "en": {
-      "description": "Fetch official statistics, calculate a change in R, and interpret a chart.",
-      "title": "API 2 · Work with API Data in R"
+      "description": "How does an application request official statistics and use the response to compare quarters?",
+      "title": "API 2 · Requesting and Comparing API Data"
     },
     "keywords": [],
     "href": "https://siimkl.github.io/andmep/api2/",
@@ -63,15 +63,15 @@
   },
   {
     "id": "api-3",
-    "title": "API 3 · Ühenda tehisaru API oma rakendusega",
-    "description": "Vaata, kuidas R-is töödeldud statistika jõuab tõlgendamiseks keelemudelile.",
+    "title": "API 3 · Keelemudeli kasutamine API kaudu",
+    "description": "Ühelt API-lt küsid arvud, teiselt selgituse. Siin saad mudeli vastust algsete arvudega võrrelda.",
     "topics": [
       "Andmepädevus",
       "Tehisaru"
     ],
     "en": {
-      "description": "Follow statistics processed in R as they are sent to a language model for interpretation.",
-      "title": "API 3 · Connect an AI API to Your Application"
+      "description": "One API supplies the figures, another returns an explanation. The original figures are there for comparison.",
+      "title": "API 3 · Using a Language Model via an API"
     },
     "keywords": [],
     "href": "https://siimkl.github.io/andmep/api3/",
