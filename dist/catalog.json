@@ -79,14 +79,14 @@
   },
   {
     "id": "veebikraapimine",
-    "title": "Veebikraapimine R-is",
-    "description": "Leia HTML-ist korduvad kirjed ja koosta neist kontrollitud andmetabel.",
+    "title": "Veebikraapimine",
+    "description": "Näide sellest, kuidas GET-päringuga saadud HTML-ist leitakse tsitaadid ja koondatakse need ühte tabelisse.",
     "topics": [
       "Andmepädevus"
     ],
     "en": {
-      "description": "Find repeating records in HTML and turn them into a checked data table.",
-      "title": "Web Scraping in R"
+      "description": "An example of how a GET request retrieves HTML and how quotes from that HTML are collected in a table.",
+      "title": "Web Scraping"
     },
     "keywords": [],
     "href": "https://siimkl.github.io/andmep/kraapimine/",
@@ -94,15 +94,15 @@
   },
   {
     "id": "ai-andmetoo",
-    "title": "Kes õpetab tehisaru?",
-    "description": "Märgenda tööotsijate kirjed ja jälgi, kuidas valikud mõjutavad mudeli soovitusi.",
+    "title": "Treeningandmete märgendamine",
+    "description": "Väljamõeldud tööotsijate näitel saad jälgida, kuidas inimese valitud märgend jõuab näidissoovitusse ja kuidas seda soovitust hinnata.",
     "topics": [
       "Andmepädevus",
       "Tehisaru"
     ],
     "en": {
-      "description": "Label job seeker records and see how your choices shape the model’s recommendations.",
-      "title": "Who Teaches AI?"
+      "description": "Using fictional job seeker records, you can trace how a human label becomes a sample recommendation and assess whether it fits.",
+      "title": "Labeling Training Data"
     },
     "keywords": [],
     "href": "https://siimkl.github.io/andmep/ai-andmetoo/",
